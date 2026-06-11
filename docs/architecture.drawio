@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10">
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+
+    <!-- User Interface Layer -->
+    <mxCell id="2" value="USER INTERFACE&#xa;(Web UI / Teams / Copilot Studio)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+      <mxGeometry x="200" y="20" width="400" height="60" as="geometry"/>
+    </mxCell>
+
+    <!-- HTTPS Arrow -->
+    <mxCell id="3" value="HTTPS POST" style="edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" source="2" target="4" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+    <!-- FastAPI Application -->
+    <mxCell id="4" value="FASTAPI APPLICATION (Python 3.11)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;verticalAlign=top;" vertex="1" parent="1">
+      <mxGeometry x="100" y="120" width="600" height="320" as="geometry"/>
+    </mxCell>
+
+    <!-- Access Control Layer -->
+    <mxCell id="5" value="ACCESS CONTROL LAYER&#xa;RBAC verification → Branch scope enforcement" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="150" y="150" width="500" height="50" as="geometry"/>
+    </mxCell>
+
+    <!-- RAG Engine -->
+    <mxCell id="6" value="RAG ENGINE&#xa;1. Search Azure AI Search (branch-filtered)&#xa;2. Build context from top-K chunks&#xa;3. Call Azure OpenAI GPT-4o&#xa;4. Store turn in CosmosDB" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=10;align=left;" vertex="1" parent="1">
+      <mxGeometry x="150" y="220" width="500" height="80" as="geometry"/>
+    </mxCell>
+
+    <!-- Document Processor -->
+    <mxCell id="7" value="Document Processor&#xa;PDF/DOCX/XLSX extract" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="150" y="320" width="150" height="60" as="geometry"/>
+    </mxCell>
+
+    <!-- Financial Calculator -->
+    <mxCell id="8" value="Financial Calculator&#xa;DTI/DSCR/LTV" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="320" y="320" width="150" height="60" as="geometry"/>
+    </mxCell>
+
+    <!-- CAM Generator -->
+    <mxCell id="9" value="CAM Generator&#xa;Structured Word output" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="490" y="320" width="150" height="60" as="geometry"/>
+    </mxCell>
+
+    <!-- Azure AI Search -->
+    <mxCell id="10" value="Azure AI Search&#xa;Vector + Semantic search&#xa;Branch-scoped RLS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="100" y="500" width="180" height="80" as="geometry"/>
+    </mxCell>
+
+    <!-- Azure CosmosDB -->
+    <mxCell id="11" value="Azure CosmosDB&#xa;Conversations&#xa;CAM History&#xa;Audit Log&#xa;User Profiles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="320" y="500" width="180" height="80" as="geometry"/>
+    </mxCell>
+
+    <!-- Azure Key Vault -->
+    <mxCell id="12" value="Azure Key Vault&#xa;(Secrets)&#xa;Zero Trust Security" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="540" y="500" width="180" height="80" as="geometry"/>
+    </mxCell>
+
+    <!-- Connections to Azure services -->
+    <mxCell id="13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" source="4" target="10" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" source="4" target="11" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" source="4" target="12" parent="1">
+      <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+
+  </root>
+</mxGraphModel>
